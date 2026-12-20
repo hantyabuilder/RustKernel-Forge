@@ -1,0 +1,6 @@
+{
+  "name": "RustKernel Multi-Agent OS Forge",
+  "description": "Sistem orkestrasi 5 Agen AI spesialis untuk merancang, menulis kode Rust #![no_std], mengaudit keamanan blok unsafe, menyiapkan skrip QEMU, dan menyusun dokumentasi komponen OS bare-metal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

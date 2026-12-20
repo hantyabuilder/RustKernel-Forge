@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #0b0f14;
+  --color-surface: #111720;
+  --color-surface-raised: #161e29;
+  --color-surface-code: #0c1016;
+  --color-border-subtle: #212a36;
+  --color-border-strong: #2f3b4c;
+  --color-rust: #e05a2b;
+  --color-rust-hover: #ea6d40;
+  --color-rust-muted: #9e3d1c;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background-color: #0b0f14;
+    color: #e6edf3;
+  }
+
+  body {
+    overflow-x: hidden;
+    letter-spacing: 0.005em;
+  }
+
+  button,
+  a,
+  select,
+  textarea,
+  input {
+    &:focus-visible {
+      outline: 2px solid #e05a2b;
+      outline-offset: 2px;
+    }
+  }
+}
+
+/* Custom subtle dark scrollbars for IDE panes */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #253040;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #35445a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
